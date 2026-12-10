@@ -6,18 +6,17 @@ Clip Studio Paint — Windows setup and configuration · Premium workspace · Ze
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Clip Studio Paint** for Windows.
+> **This is the download page.** Use the link below to get **Clip Studio Paint** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ohsxphlxtdl.moltora.com](https://ohsxphlxtdl.moltora.com/)** |
-| **Full URL** | `https://ohsxphlxtdl.moltora.com/` |
+| **Direct link** | **[Install](https://tszzwvqzlla.seravox.icu/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ohsxphlxtdl.moltora.com](https://ohsxphlxtdl.moltora.com/)** in your browser
+1. Open **[Download](https://tszzwvqzlla.seravox.icu/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
